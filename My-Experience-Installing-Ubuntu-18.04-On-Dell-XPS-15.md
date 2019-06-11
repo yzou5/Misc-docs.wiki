@@ -17,7 +17,7 @@ Windows can't boot anymore.
 
 1. My current status is that I have to set SATA on the RAID On mode to use Windows 10, but change it to AHCI mode to use Ubuntu. This is not an solution at all. However, at least I never have to reinstall a system during this whole process. 
 
-1. List some of the online resource I've been looking at: 
+1. List some of the online resources I've been looking at: 
 
     * https://www.dell.com/community/Linux-General/XPS15-Windows-won-t-boot-after-installing-Ubuntu-dual-boot/td-p/6223245
 
